@@ -1,0 +1,123 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{7}
+\title[Nine agents under best-companion preferences]{Nine agents are necessary and sufficient for instability under best-companion preferences}
+\begin{document}
+\begin{abstract}
+We exhibit a preference profile on nine agents for which no partition
+into triples is stable under the best-companion rule. We give a finite
+covering certificate for all 280 partitions and a separate argument for
+stability on three and six agents. This determines the minimum asked
+for in McKay's dissertation.
+\end{abstract}
+\maketitle
+
+\section{The preference rule}
+An instance has a positive multiple of three agents. Each ranks all
+other agents strictly. The rank assigned to a triple by one of its
+members is the smaller of the two companion ranks. A partition is
+stable if there is no triple in which each member's rank strictly
+improves over the assigned triple. McKay~\cite[Section 4.5, p.~53]{mckay}
+bounds the smallest unstable instance between 9 and 15 and asks for
+its exact size.
+
+\begin{theorem}
+The smallest unstable instance has nine agents.
+\end{theorem}
+
+\section{The nine-agent certificate}
+Take the following preference rows, from best to worst:
+\[
+\begin{array}{c|cccccccc}
+0&7&5&2&8&1&3&4&6\\
+1&4&8&0&3&6&7&5&2\\
+2&8&7&1&0&4&5&6&3\\
+3&7&2&5&0&4&6&8&1\\
+4&8&0&1&5&2&6&7&3\\
+5&2&1&4&0&7&3&8&6\\
+6&5&0&1&4&8&3&7&2\\
+7&1&4&2&0&5&6&8&3\\
+8&0&7&5&2&6&4&3&1
+\end{array}
+\]
+To enumerate a partition, take the least remaining agent and choose
+its two partners. Repeat on the remaining six and three agents.
+Every partition occurs once, since its triple containing the least
+remaining agent fixes the pair at each stage. Thus there are
+$\binom82\binom52=280$ partitions.
+
+For a partition $M$, compute the best rank $r_i(M)$ of every agent
+$i$. A proposed triple $ijk$ covers precisely the partitions for
+which each member has one of the other two members strictly above
+its value $r_i(M)$ in its preference row. For example, $047$ blocks
+$012\mid345\mid678$: at the agents $0,4,7$ the respective best ranks
+change from $3,4,6$ to $1,2,2$.
+
+The following is a covering certificate, read across each row in order.
+An entry is the number of new partitions covered by the displayed
+triple after removing the coverage of all preceding triples.
+\begin{verbatim}
+147:76  078:39  238:27  048:18  178:16  145:15
+047:14  017:13  478:11  256: 8  012: 6  015: 6
+158: 5  058: 4  237: 4  018: 3  128: 3  146: 3
+458: 3  024: 2  045: 1  248: 1  258: 1  278: 1
+\end{verbatim}
+The entries sum to 280. To replay them, enumerate the partitions by
+the procedure above, compute all $r_i(M)$ from the displayed rows,
+and for each displayed triple mark the unmarked partitions satisfying
+its three strict rank tests. The accompanying finite checker both
+computes the certificate and tests the union over all 84 triples. A
+Lean check verifies the count and blocking property for every canonically
+generated partition.
+
+\section{Stability below nine}
+McKay's Theorem 4.4 establishes the lower bound. The following argument
+uses just the first-choice arcs. Three agents have only one partition.
+For six, draw an arc from each agent to its first choice. It is enough
+to place a triple closed under these arcs together: none of its members
+can improve, and the other three are already in their own triple.
+Alternatively, satisfying four first choices leaves fewer than three
+agents who can improve.
+
+There is a directed cycle of length at least two. A 3-cycle is a closed
+triple. A 6-cycle splits into two consecutive paths of three vertices,
+retaining four arcs. On a 5-cycle, the sixth agent points to a cycle
+vertex. Group it with that vertex and the next along the cycle.
+The remaining three vertices are consecutive, yielding two retained
+arcs in each triple.
+
+On a 4-cycle, if the two outside vertices form a 2-cycle, keep that
+pair intact and group three consecutive vertices of the 4-cycle.
+If one outside vertex points to the other, which points into the
+4-cycle, group that length-two path and the remaining three cycle
+vertices. In the remaining case, both outside vertices point directly
+to the cycle. If they have the same target, use a triple with those two agents and that
+target and the other triple of cycle vertices. If their targets differ,
+one of the two partitions of the cycle into consecutive pairs
+separates them. Add each outside vertex to the pair containing its
+target. These choices retain at least four arcs.
+
+Finally, if all directed cycles have length two, an outside vertex
+pointing to one gives a closed triple. In the absence of an outside
+vertex pointing into a cycle, every vertex is cyclic, because a
+noncyclic path must eventually enter a cycle. Then keeping two of
+the pairs intact satisfies four first choices. This exhausts the cases
+and proves the lower bound.
+
+
+\medskip
+\noindent\textbf{Research disclosure.}
+DannyExperiments directed the work. AI systems assisted with development, internal review,
+manuscript preparation, and companion checks. The manuscript has undergone internal review.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

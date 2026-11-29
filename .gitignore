@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.lake/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+actual*.txt

@@ -1,0 +1,3 @@
+'Nine.count_partitions' does not depend on any axioms
+'Nine.certificate' depends on axioms: [propext]
+'Nine.every_generated_matching_has_blocker' depends on axioms: [propext, Quot.sound]

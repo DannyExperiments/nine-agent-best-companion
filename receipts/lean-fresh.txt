@@ -1,0 +1,6 @@
+Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+ℹ [2/3] Built Nine (3.9s)
+info: Nine.lean:50:0: 'Nine.count_partitions' does not depend on any axioms
+info: Nine.lean:51:0: 'Nine.certificate' depends on axioms: [propext]
+info: Nine.lean:52:0: 'Nine.every_generated_matching_has_blocker' depends on axioms: [propext, Quot.sound]
+Build completed successfully (3 jobs).

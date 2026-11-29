@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite the accompanying manuscript when using this result."
+title: "Nine agents are necessary and sufficient for instability under best-companion preferences"
+authors:
+  - name: "DannyExperiments"
+keywords:
+  - three-dimensional roommates
+  - coalition formation
+  - stable partition
+  - best companion
+  - blocking triples
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/nine-agent-best-companion"
+doi: "10.5281/zenodo.24649934"
+preferred-citation:
+  type: article
+  title: "Nine agents are necessary and sufficient for instability under best-companion preferences"
+  authors:
+    - name: "DannyExperiments"
+  doi: "10.5281/zenodo.24649934"

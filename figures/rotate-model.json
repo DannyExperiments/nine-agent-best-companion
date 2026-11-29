@@ -1,0 +1,157 @@
+{
+  "title": "A blocking triple across a proposed partition",
+  "caption": "Each horizontal triangle is an assigned group. The additional triangle 047 strictly improves all three best-companion ranks: 3→1, 4→2, and 6→2. The finite certificate checks the same strict criterion for all 280 partitions.",
+  "points": [
+    [
+      "0",
+      0,
+      0,
+      0
+    ],
+    [
+      "1",
+      1,
+      0,
+      0
+    ],
+    [
+      "2",
+      0.35,
+      0.85,
+      0
+    ],
+    [
+      "3",
+      0,
+      0,
+      1
+    ],
+    [
+      "4",
+      1,
+      0,
+      1
+    ],
+    [
+      "5",
+      0.35,
+      0.85,
+      1
+    ],
+    [
+      "6",
+      0,
+      0,
+      2
+    ],
+    [
+      "7",
+      1,
+      0,
+      2
+    ],
+    [
+      "8",
+      0.35,
+      0.85,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "axes": [
+    "Seat x",
+    "Seat y",
+    "Assigned triple"
+  ],
+  "faces": [
+    [
+      0,
+      4,
+      7
+    ]
+  ],
+  "faceGroups": [
+    1
+  ],
+  "note": "The seat coordinates are schematic. Each horizontal layer is one assigned triple.",
+  "problem": "Q3472",
+  "legend": [
+    "Assigned triples",
+    "Blocking triple 047"
+  ],
+  "arrows": false,
+  "edgeGroups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "pointGroups": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+  ]
+}

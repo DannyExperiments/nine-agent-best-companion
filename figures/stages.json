@@ -1,0 +1,95 @@
+{
+  "title": "A blocking triple on nine agents",
+  "stages": [
+    {
+      "heading": "Start with one partition",
+      "cards": [
+        [
+          "Triple A",
+          "0, 1, 2"
+        ],
+        [
+          "Triple B",
+          "3, 4, 5"
+        ],
+        [
+          "Triple C",
+          "6, 7, 8"
+        ]
+      ],
+      "note": "A partition assigns every agent to a triple. Its best-companion rank is the better of its two companion ranks."
+    },
+    {
+      "heading": "Agent 0 compares ranks",
+      "cards": [
+        [
+          "Assigned",
+          "Best: agent 2"
+        ],
+        [
+          "Proposed triple 047",
+          "Best: agent 7"
+        ],
+        [
+          "Improvement",
+          "Position 3 → 1"
+        ]
+      ],
+      "note": "Agent 0 strictly prefers the proposed triple because agent 7 ranks higher than agent 2."
+    },
+    {
+      "heading": "Agent 4 compares ranks",
+      "cards": [
+        [
+          "Assigned",
+          "Best: agent 5"
+        ],
+        [
+          "Proposed triple 047",
+          "Best: agent 0"
+        ],
+        [
+          "Improvement",
+          "Position 4 → 2"
+        ]
+      ],
+      "note": "Agent 4 improves from its best assigned companion, agent 5, to agent 0."
+    },
+    {
+      "heading": "Agent 7 compares ranks",
+      "cards": [
+        [
+          "Assigned",
+          "Best: agent 6"
+        ],
+        [
+          "Proposed triple 047",
+          "Best: agent 4"
+        ],
+        [
+          "Improvement",
+          "Position 6 → 2"
+        ]
+      ],
+      "note": "Agent 7 also strictly improves. Since all three members improve, 047 blocks the partition."
+    },
+    {
+      "heading": "Complete coverage",
+      "cards": [
+        [
+          "Candidate partitions",
+          "28 × 10 = 280"
+        ],
+        [
+          "Possible blockers",
+          "84 triples"
+        ],
+        [
+          "Certified coverage",
+          "280 of 280"
+        ]
+      ],
+      "note": "The same strict test is applied to every partition. Each has a blocking triple, as verified by the finite certificate."
+    }
+  ]
+}

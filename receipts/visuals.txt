@@ -1,0 +1,3 @@
+Offline explorer DOM replay passed all 5 worked steps.
+GIF validated with five distinct worked frames and 2.1-second intervals.
+All GIF frames visually checked for formula rendering, labels and contrast.

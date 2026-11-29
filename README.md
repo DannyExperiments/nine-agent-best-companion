@@ -2,6 +2,7 @@
 
 <!-- verification-workflow-badges -->
 [![Repository verification](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/verify.yml) [![Finite diagnostic](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/diagnostics.yml/badge.svg)](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/diagnostics.yml) [![Partial Lean check](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/lean.yml) [![PDF build](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/nine-agent-best-companion/actions/workflows/pdf.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649934.svg)](https://doi.org/10.5281/zenodo.24649934)
 <!-- /verification-workflow-badges -->
 
 The smallest population with an unstable best-companion instance is nine.

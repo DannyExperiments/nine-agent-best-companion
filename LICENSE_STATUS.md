@@ -1,3 +1,3 @@
 # License status
 
-This candidate carries no repository-wide reuse grant. Linked sources remain under their own terms.
+All rights reserved. This release grants no repository-wide reuse license. Linked sources retain their own terms.
